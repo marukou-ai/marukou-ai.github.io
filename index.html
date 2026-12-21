@@ -40,6 +40,13 @@ h2{font-size:22px;margin:40px 0 16px}
 .sns a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--ink)}
 footer{color:var(--mute);font-size:14px;padding:48px 0 32px}
 [data-en]{display:none}html[lang=en] [data-ja]{display:none}html[lang=en] [data-en]{display:revert}
+.log{display:grid;gap:12px}
+.entry{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+.entry .meta{color:var(--mute);font-size:14px}
+.entry h3{font-size:19px;margin:4px 0 6px}
+.entry p{margin:0 0 8px}
+.entry .links{display:flex;flex-wrap:wrap;gap:14px;font-size:15px}
+.lead{color:var(--mute);margin:0 0 16px;max-width:720px}
 @media (max-width:560px){.card{grid-template-columns:1fr}}
 </style>
 </head>
@@ -53,8 +60,8 @@ footer{color:var(--mute);font-size:14px;padding:48px 0 32px}
 <section class="hero">
   <h1 data-ja>パソコンの「ちょっと困った」を片付ける道具</h1>
   <h1 data-en>Small tools for small PC annoyances</h1>
-  <p data-ja>Marukou は、個人で Windows ソフトを作っています。作る過程や使い方も、SNS で発信しています。</p>
-  <p data-en>Marukou makes Windows apps as an indie developer, and shares how they are built and used on social media.</p>
+  <p data-ja>Marukou は、個人で Windows ソフトを作っています。作る過程や使い方、AI に宣伝を任せる実験の記録も発信しています。</p>
+  <p data-en>Marukou makes Windows apps as an indie developer, and shares how they are built, how to use them, and an ongoing experiment in AI-run marketing.</p>
 </section>
 
 <h2 data-ja>ソフト</h2><h2 data-en>Apps</h2>
@@ -73,6 +80,21 @@ footer{color:var(--mute);font-size:14px;padding:48px 0 32px}
 </article>
 <p class="soon" style="margin-top:16px" data-ja>次のソフトも準備中です。</p>
 <p class="soon" style="margin-top:16px" data-en>More apps are on the way.</p>
+
+<h2 id="lab" data-ja>実験記録：AIに宣伝を任せてみた</h2><h2 data-en>Lab notes: letting AI do the marketing</h2>
+<p class="lead" data-ja>個人開発のソフトの宣伝を、AI にどこまで任せられるかを試しています。何を作って、何が効いて、どこでつまずいたかを、数字も含めて記録します。</p>
+<p class="lead" data-en>An experiment in handing an indie app's marketing to AI: what was built, what worked, where it got stuck, with real numbers.</p>
+<div class="log">
+  <article class="entry">
+    <div class="meta">#1 · 2026-12-21</div>
+    <h3 data-ja>AI が勝手に投稿するボットを作った</h3><h3 data-en>Built a bot that posts on its own</h3>
+    <p data-ja>AI が週 2 回、ネタを考えて文章を書き、X に投稿します。動かしているのは GitHub のクラウドなので、パソコンの電源は要りません。事実メモにないことは書かない、速さを盛らない、前と似た文は出さない、といったチェックを通してから出します。Meta（Threads・Instagram）の自動化は、設定でつまずいて今回は見送り。</p>
+    <p data-en>Twice a week, AI picks a topic, writes a post and publishes it to X from GitHub's cloud, no PC needed. Each post is checked first: nothing outside the fact sheet, no speed claims, nothing too similar to past posts. Automating Meta (Threads, Instagram) stalled at setup, so it's on hold.</p>
+    <div class="links">
+      <a href="https://x.com/Marukou_apps/status/2135019541532930526"><span data-ja>AI が初めて書いた投稿</span><span data-en>The AI's first post</span></a>
+    </div>
+  </article>
+</div>
 
 <h2 data-ja>SNS</h2><h2 data-en>Follow</h2>
 <div class="sns">
