@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ちょこ測OCR｜座標求積表を囲んで読み取り、計算まで確かめる無料ソフト</title>
+<meta name="description" content="画面の座標求積表を囲むだけで読み取り、計算が合うか確かめて、SIMA や Excel に渡せる Windows 用の無料ソフトです。ネットにつながず使えます。">
+<meta property="og:title" content="ちょこ測OCR">
+<meta property="og:description" content="画面の座標求積表を囲むだけ。計算が合うか確かめて、SIMA や Excel に渡せる無料ソフト。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marukou-ai.github.io/chokosoku-ocr/">
+<meta property="og:image" content="https://marukou-ai.github.io/chokosoku-ocr/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#14233f;--mute:#566583;--blue:#1c62c9;--line:#d5deec;--pale:#eef3fa;--red:#c0362f;--green:#1d7d46}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.8 "Noto Sans JP",system-ui,sans-serif}
+h1,h2,h3{line-height:1.35;margin:0;font-weight:900;text-wrap:balance}
+a{color:var(--blue)}a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+img,video{max-width:100%;height:auto;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:15px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px}
+.hero{background:var(--pale);padding:56px 0 64px;border-block:1px solid var(--line)}
+.hero h1{font-size:clamp(29px,5vw,50px)}
+.hero p{max-width:40em;margin:18px 0 26px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;border-radius:8px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#154fa6}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0!important}
+.hero figure{margin:40px 0 0}.shot{border:1px solid var(--line);border-radius:8px;background:#fff}
+section{padding:64px 0 0}h2{font-size:clamp(23px,3.4vw,32px);margin-bottom:28px}
+.row{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:center;padding:28px 0;border-top:1px solid var(--line)}
+.row h3{font-size:22px}.row p{margin:10px 0 0;color:var(--mute)}
+.g{color:var(--green)}.r{color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:start}
+ul{margin:0;padding-left:1.3em}li{margin:0 0 10px}
+video{width:300px;border-radius:12px;background:#0b1a40}
+dl{margin:0;display:grid;grid-template-columns:9em 1fr}dt,dd{margin:0;padding:12px 0;border-top:1px solid var(--line)}dt{font-weight:700}
+.end{margin-top:72px;background:var(--pale);border-block:1px solid var(--line);padding:48px 0;text-align:center}
+footer{padding:32px 0;font-size:14px;color:var(--mute)}footer a{margin-right:18px}
+@media(max-width:760px){.row,.two{grid-template-columns:1fr;gap:20px}dl{grid-template-columns:1fr}dt{padding-bottom:0}dd{border:0;padding-top:0}section{padding-top:48px}video{margin:0 auto}}
+</style>
+</head>
+<body>
+<div class="wrap"><header>
+  <a class="brand" href="./"><img src="media/icon.png" alt="">ちょこ測OCR</a>
+  <a href="../">Marukou のソフト一覧</a>
+</header></div>
+
+<div class="hero"><div class="wrap">
+  <h1>座標求積表を囲むだけ。<br>読み取って、計算まで確かめます。</h1>
+  <p>PDF や画像の座標求積表を、手で打ち直していませんか？「ちょこ測OCR」は、画面に映った表を読み取り、面積などを計算し直して、表の数字と合うかを確かめる無料ソフトです。確かめた座標は、SIMA や Excel に渡せます。</p>
+  <a class="btn" href="https://apps.microsoft.com/detail/9MTKKWSZDF7R">Microsoft Store で無料で入手</a>
+  <p class="note">Windows 10 / 11（64 ビット）用・画面は日本語</p>
+  <figure><img class="shot" src="media/main.webp" width="1920" height="1080" alt="左に画面の座標求積表、右にそれを読み取って計算チェックまで済ませた、ちょこ測OCR の窓"></figure>
+</div></div>
+
+<div class="wrap">
+<section>
+  <h2>使い方</h2>
+  <div class="row"><div><h3>1. 画面の表を囲む</h3><p>「表」を選んで、座標求積表をマウスで囲みます。PDF でも、スキャンした画像でも、画面に映っていれば読めます。</p></div><img class="shot" loading="lazy" src="media/table.webp" width="986" height="503" alt="読み取る前の座標求積表の見本"></div>
+  <div class="row"><div><h3>2. 計算が合うか確かめる</h3><p>読み取った座標から、距離・倍面積・面積・地積・坪数を計算し直します。全部合えば <b class="g">「すべて合います」</b> と出ます。</p></div><img class="shot" loading="lazy" src="media/check.webp" width="570" height="430" alt="計算チェックがすべて合った結果"></div>
+  <div class="row"><div><h3>3. 合わない所を直す</h3><p>合わないときは、読み違えたらしいセルを <b class="r">赤</b> で示します。1文字直すとすべて合う数字が見つかれば、候補も出ます。</p></div><img class="shot" loading="lazy" src="media/wrong.webp" width="570" height="505" alt="合わない所があり、読み違えたらしいセルが赤くなった結果"></div>
+  <div class="row"><div><h3>4. SIMA で保存する</h3><p>測量ソフトに渡せる SIMA で保存できます。計算が合わないときは、保存の前にお知らせします。コピーすれば、罫線付きで Excel にも貼れます。</p></div><img class="shot" loading="lazy" src="media/sima.webp" width="778" height="425" alt="SIMA で保存した画面"></div>
+</section>
+
+<section class="two">
+  <div>
+    <h2>ほかにできること</h2>
+    <ul>
+      <li>画面の文字を読み取ってコピーする</li>
+      <li>座標求積表ではない、ふつうの表や傾いた表を読む</li>
+      <li>図面の線を拾って DXF に保存する</li>
+      <li>画面の一部を画像で切り取る</li>
+    </ul>
+    <h2 style="margin-top:44px">お使いになる前に</h2>
+    <ul>
+      <li><b>読み間違いはあります。</b>計算チェックで見つからない間違いもあるので、元の図面と必ず見比べてください。</li>
+      <li>計算チェックは、座標求積表と分かった表だけで働きます。</li>
+      <li>DXF は、画面の1画素を1単位として書き出します。実寸ではありません。</li>
+    </ul>
+  </div>
+  <video controls muted playsinline preload="metadata" width="1080" height="1920" src="media/short.mp4#t=0.5" aria-label="ちょこ測OCR の紹介動画（28秒・音なし）"></video>
+</section>
+
+<section>
+  <h2>くわしい情報</h2>
+  <dl>
+    <dt>価格</dt><dd>無料</dd>
+    <dt>対応</dt><dd>Windows 10（1809 以降）/ 11、64 ビット</dd>
+    <dt>ネット接続</dt><dd>使うときは不要です。読み取りはパソコンの中だけで行い、画像や文字を外に送りません。</dd>
+    <dt>お問い合わせ</dt><dd><a href="mailto:marukou.apps+support@gmail.com">marukou.apps+support@gmail.com</a></dd>
+  </dl>
+</section>
+</div>
+
+<div class="end"><div class="wrap"><h2>次の座標求積表で、試してみてください</h2><a class="btn" href="https://apps.microsoft.com/detail/9MTKKWSZDF7R">Microsoft Store で無料で入手</a></div></div>
+<div class="wrap"><footer><a href="privacy.html">プライバシーポリシー</a><a href="../">Marukou のソフト一覧</a>© 2026 Marukou</footer></div>
+</body>
+</html>
