@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ちょこ測OCR｜座標求積表を囲んで読み取り、計算まで確かめる無料ソフト</title>
-<meta name="description" content="画面の座標求積表を囲むだけで読み取り、計算が合うか確かめて、SIMA や Excel に渡せる Windows 用の無料ソフトです。ネットにつながず使えます。">
+<title>ちょこ測OCR｜座標求積表を SIMA に、図面の線を DXF にする無料ソフト</title>
+<meta name="description" content="画面の座標求積表を読み取り、計算が合うか確かめて SIMA や Excel に。図面の線は、CAD で開ける DXF に。Windows 用の無料ソフトです。ネットにつながず使えます。">
 <meta property="og:title" content="ちょこ測OCR">
-<meta property="og:description" content="画面の座標求積表を囲むだけ。計算が合うか確かめて、SIMA や Excel に渡せる無料ソフト。">
+<meta property="og:description" content="座標求積表は、計算まで確かめて SIMA に。図面の線は、CAD で開ける DXF に。無料ソフトです。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://marukou-ai.github.io/chokosoku-ocr/">
 <meta property="og:image" content="https://marukou-ai.github.io/chokosoku-ocr/media/og.jpg">
@@ -26,7 +26,7 @@ header{display:flex;justify-content:space-between;align-items:center;gap:16px;pa
 .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:var(--ink);text-decoration:none}
 .brand img{width:36px;height:36px}
 .hero{background:var(--pale);padding:56px 0 64px;border-block:1px solid var(--line)}
-.hero h1{font-size:clamp(29px,5vw,50px)}
+.hero h1{font-size:clamp(27px,4.2vw,42px)}
 .hero p{max-width:40em;margin:18px 0 26px;color:var(--mute)}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;border-radius:8px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
 .btn:hover{background:#154fa6}
@@ -52,8 +52,8 @@ footer{padding:32px 0;font-size:14px;color:var(--mute)}footer a{margin-right:18p
 </header></div>
 
 <div class="hero"><div class="wrap">
-  <h1>座標求積表を囲むだけ。<br>読み取って、計算まで確かめます。</h1>
-  <p>PDF や画像の座標求積表を、手で打ち直していませんか？「ちょこ測OCR」は、画面に映った表を読み取り、面積などを計算し直して、表の数字と合うかを確かめる無料ソフトです。確かめた座標は、SIMA や Excel に渡せます。</p>
+  <h1>座標求積表は、計算まで確かめて SIMA に。<br>図面の線は、CAD で開ける DXF に。</h1>
+  <p>PDF や画像の座標求積表を、手で打ち直していませんか？「ちょこ測OCR」は、画面に映った表を読み取り、面積などを計算し直して、表の数字と合うかを確かめる無料ソフトです。確かめた座標は、SIMA や Excel に渡せます。図面の線を拾って、DXF に保存することもできます。</p>
   <a class="btn" href="https://apps.microsoft.com/detail/9MTKKWSZDF7R">Microsoft Store で無料で入手</a>
   <p class="note">Windows 10 / 11（64 ビット）用・画面は日本語</p>
   <figure><img class="shot" src="media/main.webp" width="1920" height="1080" alt="左に画面の座標求積表、右にそれを読み取って計算チェックまで済ませた、ちょこ測OCR の窓"></figure>
@@ -61,11 +61,16 @@ footer{padding:32px 0;font-size:14px;color:var(--mute)}footer a{margin-right:18p
 
 <div class="wrap">
 <section>
-  <h2>使い方</h2>
+  <h2>座標求積表を読む</h2>
   <div class="row"><div><h3>1. 画面の表を囲む</h3><p>「表」を選んで、座標求積表をマウスで囲みます。PDF でも、スキャンした画像でも、画面に映っていれば読めます。</p></div><img class="shot" loading="lazy" src="media/table.webp" width="986" height="503" alt="読み取る前の座標求積表の見本"></div>
   <div class="row"><div><h3>2. 計算が合うか確かめる</h3><p>読み取った座標から、距離・倍面積・面積・地積・坪数を計算し直します。全部合えば <b class="g">「すべて合います」</b> と出ます。</p></div><img class="shot" loading="lazy" src="media/check.webp" width="570" height="430" alt="計算チェックがすべて合った結果"></div>
   <div class="row"><div><h3>3. 合わない所を直す</h3><p>合わないときは、読み違えたらしいセルを <b class="r">赤</b> で示します。1文字直すとすべて合う数字が見つかれば、候補も出ます。</p></div><img class="shot" loading="lazy" src="media/wrong.webp" width="570" height="505" alt="合わない所があり、読み違えたらしいセルが赤くなった結果"></div>
   <div class="row"><div><h3>4. SIMA で保存する</h3><p>測量ソフトに渡せる SIMA で保存できます。計算が合わないときは、保存の前にお知らせします。コピーすれば、罫線付きで Excel にも貼れます。</p></div><img class="shot" loading="lazy" src="media/sima.webp" width="778" height="425" alt="SIMA で保存した画面"></div>
+</section>
+
+<section>
+  <h2>図面の線を CAD データにする</h2>
+  <div class="row"><div><h3>線を拾って DXF に保存</h3><p>「線 → DXF」を選んで図面を囲むと、線を拾って DXF に保存します。PDF や画像しかない図面を、CAD に取り込みたいときに使えます。</p><p><b>実寸にはなりません。</b>画面の1画素を1単位として書き出すので、縮尺は CAD 側で合わせてください。</p></div><img class="shot" loading="lazy" src="media/dxf.webp" width="778" height="482" alt="ちょこ測OCR が図面から拾った線の画面"></div>
 </section>
 
 <section class="two">
@@ -74,14 +79,13 @@ footer{padding:32px 0;font-size:14px;color:var(--mute)}footer a{margin-right:18p
     <ul>
       <li>画面の文字を読み取ってコピーする</li>
       <li>座標求積表ではない、ふつうの表や傾いた表を読む</li>
-      <li>図面の線を拾って DXF に保存する</li>
       <li>画面の一部を画像で切り取る</li>
     </ul>
     <h2 style="margin-top:44px">お使いになる前に</h2>
     <ul>
       <li><b>読み間違いはあります。</b>計算チェックで見つからない間違いもあるので、元の図面と必ず見比べてください。</li>
       <li>計算チェックは、座標求積表と分かった表だけで働きます。</li>
-      <li>DXF は、画面の1画素を1単位として書き出します。実寸ではありません。</li>
+      <li>DXF は、画面の1画素を1単位として書き出します。実寸ではないので、縮尺は CAD 側で合わせてください。</li>
     </ul>
   </div>
   <video controls muted playsinline preload="metadata" width="1080" height="1920" src="media/short.mp4#t=0.5" aria-label="ちょこ測OCR の紹介動画（28秒・音なし）"></video>
